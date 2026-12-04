@@ -8,7 +8,7 @@
     "client": "npm run dev --prefix client",
     "build:client": "npm run build --prefix client",
     "build": "npm run build:client",
-    "ml:forecast": "python ml_service/forecast_model.py --demo"
+    "ml:forecast": "node server/pythonResolver.js --demo"
   },
   "keywords": [
     "inventory-management",
